@@ -18,7 +18,8 @@
 -	There is no way to overcome the 2 GB / 1 Million storage limit. If you upgrade your Dataverse for Teams environment to full Dataverse, each user using this app would need to have the premium license to use it. 
 
 ### Is there any way to share the App outside the Teams? 
--	You can share the app with users outside of Teams. This is called as colleagues who are part of your organization and you can do it by creating a AD security group. Currently, the AD group has limit of 1000 users. By default the app inside the teams will be shared with OMG (Owners, Members and Guests) users of the Team.
+-	You can share the app with users outside of Teams. This is called as colleagues who are part of your organization and you can do it by creating a AD security group. The current limit for sharing with an SG was upped from 1000 to 10,000 and can be update beyond that using a PowerShell script. 
+By default the app inside the teams will be shared with OMG (Owners, Members and Guests) users of the Team.
 
 ### What is the connection between capacity, licensing in Power Platform? 
 -	Environments requires capacity not licensing. Licensing adds to capacity. If you have an standard M365 subscriptions (E1, E3 E5 etc), for each 20 licenses you can create 1 Teams environment for free. To create Power Platform environments, you need to have minimum 1 GB storage capacity free to spin up the environment. You can buy additional capacity. Please note that Microsoft Dataverse capacity (database, file, log, and add-ons) is pooled across the tenant and shared among all environments and workloads.  

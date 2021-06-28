@@ -37,4 +37,4 @@ a)	https://www.youtube.com/watch?v=HIS36rspx6g&t=37s – talks about responsive 
 b)	https://www.youtube.com/watch?v=bND8yN4jng0&t=140s – talks about responsive design using containers and templates. 
 
 ### What happens to guest users if my app gets upgraded to premium license?
-The guest users should have premium license to use it. They can get premium licenses assigned from their source tenant, or they can get one assigned in your tenant. 
+-	The guest users should have premium license to use it. They can get premium licenses assigned from their source tenant, or they can get one assigned in your tenant. 

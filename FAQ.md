@@ -16,7 +16,7 @@
 
 ### How can I overcome 2 GB storage limitation and not pay a premium license cost? is there any directions?
 -	There is no way to overcome the 2 GB / 1 Million storage limit. If you upgrade your Dataverse for Teams environment to full Dataverse, each user using this app would need to have the premium license to use it. 
--       Alternatively, the maker can create a flow to move the data from the Dataverse Table to a different data source (SharePoint, Excel etc.) to archive the data.
+-	Alternatively, the maker can create a flow to move the data from the Dataverse Table to a different data source (SharePoint, Excel etc.) to archive the data.
 
 ### Is there any way to share the App outside the Teams? 
 -	You can share the app with users outside of Teams. This is called as colleagues who are part of your organization and you can do it by creating a AD security group. The current limit for sharing with an SG was upped from 1000 to 10,000 and can be update beyond that using a PowerShell script. 

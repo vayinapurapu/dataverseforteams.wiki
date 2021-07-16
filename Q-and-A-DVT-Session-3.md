@@ -59,8 +59,8 @@ Inside teams, forms for approvals, Power Automate doesn't have the feature. It c
 
 ## Q17) What is the Power BI developer can get from Teams? 
  There are some options to integrate. Please check out these videos 
-•	This video,https://www.youtube.com/watch?v=jk6Oy2pYKj4  talks about latest 'Power BI app in Teams'. 
-•	This video https://www.youtube.com/watch?v=xA15y1ja6rw talks about viewing, subscripting reports in Teams. Viewing and sharing reports, spotlighting reports is possible in Teams. The development of reports needs to be done in Power BI and should be published in workspaces.           
+* This video,https://www.youtube.com/watch?v=jk6Oy2pYKj4  talks about latest 'Power BI app in Teams'. 
+* This video https://www.youtube.com/watch?v=xA15y1ja6rw talks about viewing, subscripting reports in Teams. Viewing and sharing reports, spotlighting reports is possible in Teams. The development of reports needs to be done in Power BI and should be published in workspaces.           
 
 ## Q18) Is there any way to migrate SharePoint Designer Workflow to new Power Automate Platform?
 There is no way as of now. Focus on Power platform to enhance the existing experience. The only way is to recreate step by step. 
